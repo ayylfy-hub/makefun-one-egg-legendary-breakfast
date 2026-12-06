@@ -1,5 +1,5 @@
 // One Egg, One Legendary Breakfast — entry program.
-// One sunny egg crowning a dome of golden turmeric leftover rice, yolk
+// One sunny egg crowns a dome of golden turmeric leftover rice, its yolk
 // dripping like lava, with sambal swirl, cabbage-carrot slaw, cucumber,
 // tomato, crispy shallots and kerupuk standing up like a crown.
 // Copies the photograph (entry.jpg, 1024x1024 JPEG, well under 1 MiB)
@@ -19,4 +19,4 @@ if (bytes.length > 1024 * 1024) throw new Error(`entry.jpg is ${bytes.length} by
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
 copyFileSync(source, join(outDir, "entry.png"));
-console.log(`entry.png written: ${bytes.length} bytes (JPEG, 1024x1024)`);
+console.log(`legendary breakfast served: entry.png ${bytes.length} bytes (JPEG, 1024x1024)`);
